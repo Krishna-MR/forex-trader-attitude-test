@@ -1,3 +1,4 @@
+
 :root {
   --page-bg: #f0ebf8;
   --card-bg: #ffffff;
@@ -112,9 +113,18 @@ body {
   margin-right: 6px;
 }
 
+/* ---- Participant Form Layout ---- */
+
+.participant-form {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
 /* ---- Form fields ---- */
 
 .field {
+  width: 100%;
   margin-bottom: 20px;
 }
 
@@ -134,9 +144,10 @@ body {
 
 .text-input,
 .select-input {
+  display: block;
   width: 100%;
-  max-width: 360px;
-  padding: 10px 12px;
+  max-width: none;
+  padding: 11px 14px;
   font: inherit;
   font-size: 15px;
   color: var(--heading-text);
@@ -181,7 +192,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 28px;
+  padding: 12px 32px;
   font: inherit;
   font-size: 15px;
   font-weight: 500;
@@ -203,10 +214,13 @@ body {
   cursor: not-allowed;
 }
 
+/* Center the Continue button */
+
 .btn-row {
   display: flex;
-  justify-content: flex-end;
-  margin-top: 8px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
 }
 
 /* ---- Radio options ---- */
@@ -381,16 +395,15 @@ body {
     font-size: 24px;
   }
 
-  .text-input,
-  .select-input {
-    max-width: none;
+  .participant-form {
+    max-width: 100%;
   }
 
   .btn {
-    width: 100%;
+    min-width: 140px;
   }
 
   .btn-row {
-    flex-direction: column;
+    justify-content: center;
   }
 }

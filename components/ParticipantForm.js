@@ -78,7 +78,7 @@ export default function ParticipantForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate>
+    <form className="participant-form" onSubmit={handleSubmit} noValidate>
       <div className="field">
         <label className="field-label" htmlFor="fullName">
           Full Name
